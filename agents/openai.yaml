@@ -1,0 +1,7 @@
+interface:
+  display_name: "Design Isolation Planner"
+  short_description: "Plan before coding with gates"
+  default_prompt: "Use $design-isolation-planner to turn this rough project idea into a decision-complete implementation plan before coding."
+
+policy:
+  allow_implicit_invocation: true
